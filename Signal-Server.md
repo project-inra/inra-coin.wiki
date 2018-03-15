@@ -26,7 +26,7 @@ Adds a peer to the list.
 | `port` | `number` | ✓        | The port number this peer is listening on. Pheraps we should define a common behavior for ports like in [Torrent downloader](http://www.bittorrent.org/beps/bep_0003.html#trackers). |
 | `ip`   | `string` | ✗        | An optional parameter giving the IP (or DNS name) which this peer is at. Not really used right now. Overrides automatically detected IP. |
 
-<p style="color: green">Returns **200** on success:</p>
+Returns **200** on success:
 
 ```json
 {
@@ -39,7 +39,7 @@ Adds a peer to the list.
 }
 ```
 
-<p style="color: red">Returns **400** on validation error:</p>
+Returns **400** on validation error:
 
 ```json
 {
@@ -58,7 +58,7 @@ Returns an array of connected peer IPs.
 |:-------|:---------|:--------:|:------------|
 | `hash` | `string` | ✗        | Returns the IP address for a given peer hash. Not really used right now, but might come in handy in the future. |
 
-<p style="color: green">Returns **200** on success:</p>
+Returns **200** on success:
 
 ```json
 {
@@ -78,7 +78,7 @@ Returns an array of connected peer IPs.
 |:-------|:---------|:--------:|:------------|
 | `hash` | `string` | ✓        | Deletes a given IP from the list based on the `hash`. Generally used when a peer wants to disconnect from the network and prevent the Signal Server from returning his IP (cleanup). |
 
-<p style="color: green">Returns **200** on success:</p>
+Returns **200** on success:
 
 ```json
 {
