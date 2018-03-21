@@ -1,4 +1,4 @@
-- [Home](home)
+- [Getting started](home)
 
 ---
 
